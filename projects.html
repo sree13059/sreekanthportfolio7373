@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects - Sreekanth MERN Full Stack Developer</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link href="style.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Header/Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-primary" href="index.html" data-bs-toggle="tooltip" title="Sreekanth Portfolio">
+                <i class="bi bi-code-slash text-warning me-2 fs-5"></i>Sreekanth
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">
+                            <i class="bi bi-house-door me-1"></i>Home
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">
+                            <i class="bi bi-person me-1"></i>About
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="experience.html">
+                            <i class="bi bi-gear me-1"></i>Experience
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="projects.html">
+                            <i class="bi bi-folder me-1"></i>Projects
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">
+                            <i class="bi bi-envelope me-1"></i>Contact Us
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Projects Hero Section -->
+        <div class="projects-hero py-5 bg-gradient-primary text-white">
+            <div class="container">
+                <div class="row text-center">
+                    <div class="col-lg-8 mx-auto" data-aos="fade-up">
+                        <h1 class="display-4 fw-bold mb-4">Development Projects</h1>
+                        <p class="lead mb-4">
+                            Explore my portfolio of successful full-stack development projects across various industries and technologies.
+                            Each project demonstrates modern development practices and scalable solutions.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Project Filter -->
+        <div class="project-filter py-4 bg-light">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-lg-8">
+                        <div class="filter-buttons text-center" data-aos="fade-up">
+                            <button class="btn btn-outline-primary me-2 mb-2 filter-btn active" data-filter="all">All Projects</button>
+                            <button class="btn btn-outline-primary me-2 mb-2 filter-btn" data-filter="web">Web Apps</button>
+                            <button class="btn btn-outline-primary me-2 mb-2 filter-btn" data-filter="mobile">Mobile Apps</button>
+                            <button class="btn btn-outline-primary me-2 mb-2 filter-btn" data-filter="fullstack">Full Stack</button>
+                            <button class="btn btn-outline-primary me-2 mb-2 filter-btn" data-filter="api">API Development</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Projects Grid -->
+        <div class="projects-grid py-5">
+            <div class="container">
+                <div class="row" id="projects-container">
+                    <!-- SharpDesk Mobile Testing -->
+                    <div class="col-lg-6 mb-4 project-item" data-category="automation manual" data-aos="fade-up" data-aos-delay="100">
+                        <div class="project-card card border-0 shadow-sm h-100">
+                            <div class="project-image">
+                                <div class="image-placeholder bg-primary d-flex align-items-center justify-content-center" style="height: 200px;">
+                                    <i class="bi bi-phone display-1 text-white"></i>
+                                </div>
+                                <div class="project-overlay">
+                                    <div class="project-links">
+                                        <button class="btn btn-light btn-sm me-2" data-bs-toggle="modal" data-bs-target="#project1Modal">
+                                            <i class="bi bi-eye me-1"></i>View Details
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <div class="project-tags mb-2">
+                                    <span class="badge bg-primary me-1">Mobile</span>
+                                    <span class="badge bg-success me-1">Manual</span>
+                                    <span class="badge bg-warning">Automation</span>
+                                </div>
+                                <h5 class="card-title fw-bold">Kiaansexperts Pvt. Ltd.</h5>
+                                <p class="card-text text-muted">
+                                    Professional business website for Kiaansexperts Pvt. Ltd. featuring company services,
+                                    portfolio showcase, and contact integration with modern responsive design.
+                                </p>
+                                <div class="project-stats">
+                                    <small class="text-muted">
+                                        <i class="bi bi-code me-1"></i>HTML/CSS/JS
+                                        <i class="bi bi-bootstrap ms-3 me-1"></i>Bootstrap
+                                        <i class="bi bi-clock ms-3 me-1"></i>2 Months
+                                    </small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- EchoBot Testing -->
+                    <div class="col-lg-6 mb-4 project-item" data-category="manual automation" data-aos="fade-up" data-aos-delay="200">
+                        <div class="project-card card border-0 shadow-sm h-100">
+                            <div class="project-image">
+                                <div class="image-placeholder bg-success d-flex align-items-center justify-content-center" style="height: 200px;">
+                                    <i class="bi bi-robot display-1 text-white"></i>
+                                </div>
+                                <div class="project-overlay">
+                                    <div class="project-links">
+                                        <button class="btn btn-light btn-sm me-2" data-bs-toggle="modal" data-bs-target="#project2Modal">
+                                            <i class="bi bi-eye me-1"></i>View Details
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <div class="project-tags mb-2">
+                                    <span class="badge bg-success me-1">Chatbot</span>
+                                    <span class="badge bg-info me-1">API</span>
+                                    <span class="badge bg-primary">Automation</span>
+                                </div>
+                                <h5 class="card-title fw-bold">Avighna Energy Solution Pvt. Ltd.</h5>
+                                <p class="card-text text-muted">
+                                    Corporate website for Avighna Energy Solution Pvt. Ltd. showcasing energy solutions,
+                                    company profile, services, and client testimonials with modern UI/UX design.
+                                </p>
+                                <div class="project-stats">
+                                    <small class="text-muted">
+                                        <i class="bi bi-code me-1"></i>HTML/CSS/JS
+                                        <i class="bi bi-lightning ms-3 me-1"></i>Energy Solutions
+                                        <i class="bi bi-clock ms-3 me-1"></i>3 Months
+                                    </small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- SharpDesk Web Platform -->
+                    <div class="col-lg-6 mb-4 project-item" data-category="manual automation" data-aos="fade-up" data-aos-delay="300">
+                        <div class="project-card card border-0 shadow-sm h-100">
+                            <div class="project-image">
+                                <div class="image-placeholder bg-warning d-flex align-items-center justify-content-center" style="height: 200px;">
+                                    <i class="bi bi-laptop display-1 text-white"></i>
+                                </div>
+                                <div class="project-overlay">
+                                    <div class="project-links">
+                                        <button class="btn btn-light btn-sm me-2" data-bs-toggle="modal" data-bs-target="#project3Modal">
+                                            <i class="bi bi-eye me-1"></i>View Details
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <div class="project-tags mb-2">
+                                    <span class="badge bg-warning me-1">Web</span>
+                                    <span class="badge bg-primary me-1">Functional</span>
+                                    <span class="badge bg-success">Manual</span>
+                                </div>
+                                <h5 class="card-title fw-bold">Karnataka Balija Yuvasakthi</h5>
+                                <p class="card-text text-muted">
+                                    Mobile application for Karnataka Balija Yuvasakthi community featuring event management,
+                                    member directory, news updates, and community engagement features.
+                                </p>
+                                <div class="project-stats">
+                                    <small class="text-muted">
+                                        <i class="bi bi-code me-1"></i>React Native
+                                        <i class="bi bi-people ms-3 me-1"></i>Community App
+                                        <i class="bi bi-clock ms-3 me-1"></i>4 Months
+                                    </small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Cocord PC Portal -->
+                    <div class="col-lg-6 mb-4 project-item" data-category="manual automation" data-aos="fade-up" data-aos-delay="400">
+                        <div class="project-card card border-0 shadow-sm h-100">
+                            <div class="project-image">
+                                <div class="image-placeholder bg-info d-flex align-items-center justify-content-center" style="height: 200px;">
+                                    <i class="bi bi-pc-display display-1 text-white"></i>
+                                </div>
+                                <div class="project-overlay">
+                                    <div class="project-links">
+                                        <button class="btn btn-light btn-sm me-2" data-bs-toggle="modal" data-bs-target="#project4Modal">
+                                            <i class="bi bi-eye me-1"></i>View Details
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <div class="project-tags mb-2">
+                                    <span class="badge bg-info me-1">Desktop</span>
+                                    <span class="badge bg-primary me-1">Portal</span>
+                                    <span class="badge bg-success">Manual</span>
+                                </div>
+                                <h5 class="card-title fw-bold">VisitAmaravathi Mobile App</h5>
+                                <p class="card-text text-muted">
+                                    Tourism mobile application for Amaravathi featuring location guides, hotel bookings,
+                                    local attractions, cultural information, and navigation features.
+                                </p>
+                                <div class="project-stats">
+                                    <small class="text-muted">
+                                        <i class="bi bi-code me-1"></i>React Native
+                                        <i class="bi bi-geo-alt ms-3 me-1"></i>Tourism App
+                                        <i class="bi bi-clock ms-3 me-1"></i>3 Months
+                                    </small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- PC Downloader -->
+                    <div class="col-lg-6 mb-4 project-item" data-category="manual automation" data-aos="fade-up" data-aos-delay="500">
+                        <div class="project-card card border-0 shadow-sm h-100">
+                            <div class="project-image">
+                                <div class="image-placeholder bg-secondary d-flex align-items-center justify-content-center" style="height: 200px;">
+                                    <i class="bi bi-download display-1 text-white"></i>
+                                </div>
+                                <div class="project-overlay">
+                                    <div class="project-links">
+                                        <button class="btn btn-light btn-sm me-2" data-bs-toggle="modal" data-bs-target="#project5Modal">
+                                            <i class="bi bi-eye me-1"></i>View Details
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <div class="project-tags mb-2">
+                                    <span class="badge bg-secondary me-1">Utility</span>
+                                    <span class="badge bg-primary me-1">Desktop</span>
+                                    <span class="badge bg-success">Manual</span>
+                                </div>
+                                <h5 class="card-title fw-bold">VisitAmaravathi Website</h5>
+                                <p class="card-text text-muted">
+                                    Tourism website for Amaravathi featuring destination guides, accommodation listings,
+                                    local experiences, booking system, and interactive maps.
+                                </p>
+                                <div class="project-stats">
+                                    <small class="text-muted">
+                                        <i class="bi bi-code me-1"></i>HTML/CSS/JS
+                                        <i class="bi bi-map ms-3 me-1"></i>Tourism Website
+                                        <i class="bi bi-clock ms-3 me-1"></i>2 Months
+                                    </small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Additional Project Placeholder -->
+                    <div class="col-lg-6 mb-4 project-item" data-category="manual performance" data-aos="fade-up" data-aos-delay="600">
+                        <div class="project-card card border-0 shadow-sm h-100">
+                            <div class="project-image">
+                                <div class="image-placeholder bg-dark d-flex align-items-center justify-content-center" style="height: 200px;">
+                                    <i class="bi bi-gear display-1 text-white"></i>
+                                </div>
+                                <div class="project-overlay">
+                                    <div class="project-links">
+                                        <button class="btn btn-light btn-sm me-2" data-bs-toggle="modal" data-bs-target="#project6Modal">
+                                            <i class="bi bi-eye me-1"></i>View Details
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <div class="project-tags mb-2">
+                                    <span class="badge bg-dark me-1">Testing</span>
+                                    <span class="badge bg-warning me-1">Quality</span>
+                                    <span class="badge bg-success">Manual</span>
+                                </div>
+                                <h5 class="card-title fw-bold">Personal Portfolio Website</h5>
+                                <p class="card-text text-muted">
+                                    Professional portfolio website showcasing development skills, project portfolio,
+                                    experience, and contact information with modern responsive design.
+                                </p>
+                                <div class="project-stats">
+                                    <small class="text-muted">
+                                        <i class="bi bi-code me-1"></i>HTML/CSS/JS
+                                        <i class="bi bi-person ms-3 me-1"></i>Portfolio Site
+                                        <i class="bi bi-clock ms-3 me-1"></i>1 Month
+                                    </small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Project Statistics -->
+        <div class="project-stats-section py-5 bg-light">
+            <div class="container">
+                <h2 class="text-center mb-5" data-aos="fade-up">Project Statistics</h2>
+                <div class="row text-center">
+                    <div class="col-lg-3 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="100">
+                        <div class="stat-card">
+                            <div class="stat-icon mb-3">
+                                <i class="bi bi-folder-check display-3 text-primary"></i>
+                            </div>
+                            <h3 class="fw-bold text-primary">25+</h3>
+                            <p class="text-muted">Projects Completed</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="200">
+                        <div class="stat-card">
+                            <div class="stat-icon mb-3">
+                                <i class="bi bi-check-circle-fill display-3 text-success"></i>
+                            </div>
+                            <h3 class="fw-bold text-primary">50+</h3>
+                            <p class="text-muted">APIs Developed</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="300">
+                        <div class="stat-card">
+                            <div class="stat-icon mb-3">
+                                <i class="bi bi-bug-fill display-3 text-danger"></i>
+                            </div>
+                            <h3 class="fw-bold text-primary">25+</h3>
+                            <p class="text-muted">Features Implemented</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="400">
+                        <div class="stat-card">
+                            <div class="stat-icon mb-3">
+                                <i class="bi bi-people-fill display-3 text-info"></i>
+                            </div>
+                            <h3 class="fw-bold text-primary">15+</h3>
+                            <p class="text-muted">Happy Clients</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Call to Action -->
+        <div class="cta-section py-5 bg-gradient-primary text-white">
+            <div class="container text-center">
+                <h2 class="mb-4" data-aos="fade-up">Have a Development Project in Mind?</h2>
+                <p class="lead mb-4" data-aos="fade-up" data-aos-delay="100">
+                    Let's discuss how I can help build scalable and modern web applications for your business
+                </p>
+                <div class="cta-buttons" data-aos="fade-up" data-aos-delay="200">
+                    <a href="contact.html" class="btn btn-warning btn-lg me-3">
+                        <i class="bi bi-envelope me-2"></i>Start Project
+                    </a>
+                    <a href="experience.html" class="btn btn-outline-light btn-lg">
+                        <i class="bi bi-gear me-2"></i>View Experience
+                    </a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Project Modals -->
+    <!-- Project 1 Modal -->
+    <div class="modal fade" id="project1Modal" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">E-commerce Platform Testing</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h6 class="fw-bold">Project Overview</h6>
+                            <p>Comprehensive testing of a large-scale e-commerce platform serving over 100,000 daily users. The project involved testing payment gateways, inventory management, user authentication, and mobile responsiveness.</p>
+                            
+                            <h6 class="fw-bold mt-3">Technologies Used</h6>
+                            <ul>
+                                <li>Selenium WebDriver for automation</li>
+                                <li>TestNG for test management</li>
+                                <li>Postman for API testing</li>
+                                <li>JIRA for bug tracking</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h6 class="fw-bold">Key Achievements</h6>
+                            <ul>
+                                <li>Automated 85% of regression tests</li>
+                                <li>Reduced testing time by 60%</li>
+                                <li>Identified critical payment gateway issues</li>
+                                <li>Improved overall system reliability by 40%</li>
+                            </ul>
+                            
+                            <h6 class="fw-bold mt-3">Testing Types</h6>
+                            <span class="badge bg-primary me-1">Functional Testing</span>
+                            <span class="badge bg-success me-1">Automation Testing</span>
+                            <span class="badge bg-warning me-1">API Testing</span>
+                            <span class="badge bg-info">Mobile Testing</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Additional modals for other projects would follow similar pattern -->
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4 mt-auto">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="mb-0">&copy; 2024 Sreekanth - MERN Full Stack Developer. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/in/sree-kanth-14862828b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" class="text-white me-3" data-bs-toggle="tooltip" title="LinkedIn">
+                            <i class="bi bi-linkedin"></i>
+                        </a>
+                        <a href="https://github.com/sree13059" target="_blank" class="text-white me-3" data-bs-toggle="tooltip" title="GitHub">
+                            <i class="bi bi-github"></i>
+                        </a>
+                        <a href="https://x.com/SreeKan22091862?t=ipOtZBMtwYSTW70x0w8ZAg&s=08" target="_blank" class="text-white me-3" data-bs-toggle="tooltip" title="Twitter">
+                            <i class="bi bi-twitter"></i>
+                        </a>
+                        <a href="https://www.upwork.com/freelancers/~018faa1eae170f9133?mp_source=share" target="_blank" class="text-white me-3" data-bs-toggle="tooltip" title="Upwork">
+                            <i class="bi bi-briefcase"></i>
+                        </a>
+                        <a href="mailto:sree13049@gmail.com" class="text-white" data-bs-toggle="tooltip" title="Email">
+                            <i class="bi bi-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- AOS Animation Library -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- Animate.css -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
